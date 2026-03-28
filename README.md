@@ -1,8 +1,13 @@
-# 🧠 Brain Stroke Detection System
+#🧠 Brain Stroke Detection System
 
-## 📌 Project Overview
+##📌 Project Overview
 
 This project focuses on detecting brain stroke from medical images using image processing and machine learning techniques. It includes classification, segmentation, and brain extraction modules.
+The system analyzes brain scan images and classifies them into:
+- 🟢Normal
+- 🔴Stroke
+
+It also highlights affected regions and provides severity insights.
 
 ---
 
@@ -96,7 +101,7 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-Ishwar Jadhav
+Mayuri Mengji
 MCA Student | AI & ML Enthusiast
 
 ---
